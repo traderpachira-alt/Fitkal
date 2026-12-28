@@ -1,29 +1,29 @@
 :root {
-  /* Kuzey ışıkları: gece mavisi zemin, aurora turkuazı ve moru */
-  --bg: #f2f5fa;
+  /* Turuncu ağırlıklı tema, yeşil vurgular */
+  --bg: #faf6f2;
   --card: #ffffff;
-  --text: #0e1a2f;
-  --muted: #5d6981;
-  --line: #e1e7f0;
-  --primary: #0f766e;
-  --primary-soft: #dff5f0;
+  --text: #24170e;
+  --muted: #76675b;
+  --line: #efe3d8;
+  --primary: #c2410c;
+  --primary-soft: #fdeee5;
   --on-primary: #ffffff;
-  --accent: #6d4ce6;
-  --accent-soft: #eeeafd;
-  --night: #0a1c3c;
+  --accent: #15803d;
+  --accent-soft: #e2f3e7;
+  --night: #7c2d12;
   --danger: #c2413b;
   --danger-soft: #fbeaea;
-  --warn: #b7791f;
-  --warn-soft: #fdf3e1;
-  --ok: #0f766e;
-  --ok-soft: #dff5f0;
+  --warn: #a16207;
+  --warn-soft: #fdf3dc;
+  --ok: #15803d;
+  --ok-soft: #e2f3e7;
   /* Ölçü renkleri (grafik ve takip kartları) – doğrulanmış palet */
-  --c-workout: #00b894;
+  --c-workout: #f47230;
   --c-water: #257de0;
-  --c-sleep: #ee7fac;
+  --c-sleep: #6a4ce2;
   --c-steps: #008a17;
-  --c-weight: #6a4ce2;
-  --grid: #e6ebf2;
+  --c-weight: #ee7fac;
+  --grid: #f0e8e1;
   --radius: 16px;
   --tabbar-h: 58px;
   --safe-b: env(safe-area-inset-bottom, 0px);
@@ -34,29 +34,29 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #060c1d;
-    --card: #0e1830;
-    --text: #e7edfb;
-    --muted: #8f9cba;
-    --line: #1c2a48;
-    --primary: #3ee8b5;
-    --primary-soft: #0f3437;
-    --on-primary: #03251d;
-    --accent: #a58bff;
-    --accent-soft: #241f4a;
-    --night: #050b20;
+    --bg: #14100d;
+    --card: #211a15;
+    --text: #f6ede5;
+    --muted: #b2a193;
+    --line: #362a21;
+    --primary: #fb8a4c;
+    --primary-soft: #3d2416;
+    --on-primary: #2a1206;
+    --accent: #4ade80;
+    --accent-soft: #163020;
+    --night: #431407;
     --danger: #f07c75;
     --danger-soft: #3a1f1e;
     --warn: #e5b05a;
     --warn-soft: #3a2f1a;
-    --ok: #3ee8b5;
-    --ok-soft: #0f3437;
-    --c-workout: #00a888;
+    --ok: #4ade80;
+    --ok-soft: #163020;
+    --c-workout: #e76624;
     --c-water: #338ced;
-    --c-sleep: #e24d8b;
+    --c-sleep: #9887ef;
     --c-steps: #0aac23;
-    --c-weight: #9887ef;
-    --grid: #1c2a48;
+    --c-weight: #e24d8b;
+    --grid: #362a21;
   }
 }
 
@@ -1711,7 +1711,7 @@ code {
 }
 
 .strip i.on {
-  background: var(--c-workout);
+  background: var(--ok);
 }
 
 /* ---------- Antrenman satırı ---------- */
@@ -2047,7 +2047,7 @@ code {
   font-variant-numeric: tabular-nums;
 }
 
-/* ---------- Kuzey ışıklı başlık (Bugün) ---------- */
+/* ---------- Turuncu başlık kartı (Bugün) ---------- */
 .hero.aurora {
   position: relative;
   overflow: hidden;
@@ -2055,7 +2055,7 @@ code {
   padding: 18px 16px 20px;
   border-radius: 22px;
   color: #fff;
-  background: linear-gradient(180deg, #050b20 0%, #0a1c3c 60%, #0b3346 100%);
+  background: linear-gradient(150deg, #7c2d12 0%, #9a3412 45%, #c2410c 100%);
   isolation: isolate;
 }
 
@@ -2071,14 +2071,14 @@ code {
 }
 
 .hero.aurora::before {
-  background: radial-gradient(60% 35% at 30% 62%, rgb(42 245 152 / 0.75), transparent 70%),
-    radial-gradient(45% 30% at 75% 48%, rgb(31 209 193 / 0.6), transparent 70%);
+  background: radial-gradient(55% 40% at 85% 85%, rgb(251 191 36 / 0.3), transparent 70%),
+    radial-gradient(40% 30% at 15% 90%, rgb(234 88 12 / 0.35), transparent 70%);
   animation: aurora 14s ease-in-out infinite alternate;
 }
 
 .hero.aurora::after {
-  background: radial-gradient(50% 28% at 70% 30%, rgb(166 107 255 / 0.65), transparent 70%),
-    radial-gradient(35% 22% at 20% 30%, rgb(224 92 245 / 0.35), transparent 70%);
+  background: radial-gradient(50% 35% at 75% 25%, rgb(253 186 116 / 0.55), transparent 70%),
+    radial-gradient(35% 25% at 20% 30%, rgb(251 146 60 / 0.4), transparent 70%);
   animation: aurora 18s ease-in-out infinite alternate-reverse;
 }
 

@@ -33,4 +33,4 @@ npm run dev
 
 ## Logo ve renkler
 
-Logo, kuzey ışıkları önünde koşan, arkası parçacıklara dağılan bir kadın koşucudur. Figür, uygulama sahibinin lisansına sahip olduğu bir stok illüstrasyondan alınmıştır (yazısı çıkarıldı, renkleri koyu zemine göre ters çevrildi ve aurora tonlarıyla boyandı). Uygulama renkleri de aynı temadan gelir: gece mavisi, aurora turkuazı ve moru.
+Logo, turuncu zemin üzerinde koşan, arkası parçacıklara dağılan bir kadın koşucudur. Figür, uygulama sahibinin lisansına sahip olduğu bir stok illüstrasyondan alınmıştır (yazısı çıkarıldı, renkleri koyu zemine göre ters çevrildi). Uygulama renkleri de aynı temadan gelir: turuncu ağırlıklı, yeşil vurgular (tamamlanan alışkanlıklar, seriler).
